@@ -332,6 +332,22 @@ table segclientes_vw_clientes_atual
 		displayFolder: Grupo econômico
 		lineageTag: 582a9ac7-6e49-4c2f-95b1-858e1c6703ed
 
+	/// Classificação da unidade da segmentação (grupo econômico ou CNPJ raiz/CPF) pela regra da Clusterização do CRM: Cliente se ao menos 1 documento da unidade tem chassi C&F ou Agrícola dentro da idade máxima; senão Não Cliente.
+	column classificacao_crm =
+			VAR vUnidade = segclientes_vw_clientes_atual[unidade]
+			VAR vTemCliente =
+			    COUNTROWS (
+			        FILTER (
+			            ALL ( segclientes_vw_clientes_atual[unidade], segclientes_vw_clientes_atual[cliente_id] ),
+			            segclientes_vw_clientes_atual[unidade] = vUnidade
+			                && LOOKUPVALUE ( segclientes_classificacao_crm[classificacao_crm], segclientes_classificacao_crm[cliente_id], segclientes_vw_clientes_atual[cliente_id] ) = "Cliente"
+			        )
+			    ) > 0
+			RETURN IF ( vTemCliente, "Cliente", "Não Cliente" )
+		dataType: string
+		displayFolder: Segmentação
+		lineageTag: c40f5d5c-21f8-4070-9495-7d38fcab6818
+
 	partition segclientes_vw_clientes_atual = m
 		mode: import
 		source =

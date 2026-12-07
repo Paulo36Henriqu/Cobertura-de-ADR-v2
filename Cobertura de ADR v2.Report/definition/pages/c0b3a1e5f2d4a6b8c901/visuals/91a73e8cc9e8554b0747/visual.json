@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "_Medidas.Indústria Projetada",
-              "nativeQueryRef": "Indústria projetada",
-              "displayName": "Indústria projetada"
+              "nativeQueryRef": "Indústria projetada Moderado",
+              "displayName": "Indústria projetada Moderado"
             }
           ]
         }
@@ -101,6 +101,13 @@
               }
             },
             "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "textWrap": {
               "expr": {
                 "Literal": {
                   "Value": "true"

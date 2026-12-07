@@ -9,7 +9,7 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 1
 
-annotation PBI_QueryOrder = ["segclientes_clientes","segclientes_execucao","segclientes_propriedades","segclientes_referencia_ibge","segclientes_vw_clientes_atual","segclientes_vw_propriedades_atual","segclientes_vw_unidades","segclientes_vw_unidades_atual","logo_nissey","siscobertura_chassis","siscobertura_cidade","siscobertura_cidade_produto","siscobertura_cliente_produto","siscobertura_execucao","siscobertura_param_ca_microrregiao","siscobertura_param_chassi_cidade","siscobertura_param_geral","siscobertura_param_indice_maquina","siscobertura_param_industria","siscobertura_param_metas_cen","siscobertura_param_modelo","siscobertura_projecao_industria","siscobertura_resumo","siscobertura_crm_cen","siscobertura_cen","ci_oportunidades","c360_erp","c360_contatos","c360_oportunidades","c360_agenda","c360_os","c360_maquinas","c360_tickets","c360_alertas","c360_cx","vp_industria"]
+annotation PBI_QueryOrder = ["segclientes_clientes","segclientes_execucao","segclientes_propriedades","segclientes_referencia_ibge","segclientes_vw_clientes_atual","segclientes_vw_propriedades_atual","segclientes_vw_unidades","segclientes_vw_unidades_atual","logo_nissey","siscobertura_chassis","siscobertura_cidade","siscobertura_cidade_produto","siscobertura_cliente_produto","siscobertura_execucao","siscobertura_param_ca_microrregiao","siscobertura_param_chassi_cidade","siscobertura_param_geral","siscobertura_param_indice_maquina","siscobertura_param_industria","siscobertura_param_metas_cen","siscobertura_param_modelo","siscobertura_projecao_industria","siscobertura_resumo","siscobertura_crm_cen","siscobertura_cen","ci_oportunidades","c360_erp","c360_contatos","c360_oportunidades","c360_agenda","c360_os","c360_maquinas","c360_tickets","c360_alertas","c360_cx","vp_industria","segclientes_classificacao_crm"]
 
 annotation PBI_ProTooling = ["MCP-PBIModeling","DevMode"]
 
@@ -85,6 +85,7 @@ ref table LocalDateTable_cfbab839-1f60-45d0-84fd-177674cdac5d
 ref table LocalDateTable_f549211b-e147-4f89-b724-b5f68e121824
 ref table dSazonalidade
 ref table dFolgaCenario
+ref table segclientes_classificacao_crm
 
 ref cultureInfo pt-BR
 

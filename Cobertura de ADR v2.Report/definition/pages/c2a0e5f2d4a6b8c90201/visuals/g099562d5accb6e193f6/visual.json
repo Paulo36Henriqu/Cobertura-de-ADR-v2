@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "_Medidas.Demanda Grupos",
-              "nativeQueryRef": "Demanda dos grupos",
-              "displayName": "Demanda dos grupos"
+              "nativeQueryRef": "Potencial dos grupos",
+              "displayName": "Potencial dos grupos"
             }
           ]
         }

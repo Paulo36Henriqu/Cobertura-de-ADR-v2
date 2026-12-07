@@ -11455,7 +11455,7 @@ cultureInfo pt-BR
 			          }
 			        },
 			        {
-			          "% Cobertura da Demanda": {
+			          "% Cobertura do Potencial": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -11481,7 +11481,7 @@ cultureInfo pt-BR
 			          }
 			        },
 			        {
-			          "Demanda da ADR": {
+			          "Potencial da ADR": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -12465,6 +12465,16 @@ cultureInfo pt-BR
 			          }
 			        },
 			        {
+			          "Indústria projetada Moderado": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
 			          "Indústria": {
 			            "State": "Suggested",
 			            "Source": {
@@ -12953,7 +12963,7 @@ cultureInfo pt-BR
 			          }
 			        },
 			        {
-			          "Demanda dos clientes": {
+			          "Potencial dos clientes": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -33180,7 +33190,7 @@ cultureInfo pt-BR
 			          }
 			        },
 			        {
-			          "Demanda dos grupos": {
+			          "Potencial dos grupos": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -36951,9 +36961,6 @@ cultureInfo pt-BR
 			        }
 			      },
 			      "State": "Generated",
-			      "Visibility": {
-			        "Value": "Hidden"
-			      },
 			      "Terms": [
 			        {
 			          "C360 tem seleção": {
@@ -37730,134 +37737,54 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "d_cenario_MS.fator_gap": {
+			    "entity__medida.rótulo_cen_indústria_cenário": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "dCenarioMS",
-			          "ConceptualProperty": "Fator Gap"
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Rótulo Cen Indústria Cenário"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "fator gap": {
+			          "rótulo cen indústria cenário": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "fator cavity": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.5
-			          }
-			        },
-			        {
-			          "fator aperture": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.5
-			          }
-			        },
-			        {
-			          "fator hole": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "fator opening": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "fator break": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "fator breach": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "fator slit": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "fator fissure": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "fator crack": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "fator interruption": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.475
 			          }
 			        }
 			      ]
 			    },
-			    "d_cenario_MS.piso_meta_oficial": {
+			    "entity__medida.indústria_cenário": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "dCenarioMS",
-			          "ConceptualProperty": "Piso Meta Oficial"
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "% Indústria Cenário"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "piso meta oficial": {
+			          "% indústria cenário": {
 			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage indústria cenário": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct indústria cenário": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
 			          }
 			        }
 			      ]
@@ -46702,7 +46629,7 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "table_medidas.indústria_conservador": {
+			    "entity__medida.indústria_conservador": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "_Medidas",
@@ -46711,6 +46638,11 @@ cultureInfo pt-BR
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "indústria conservador": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Ind. Conserv.": {
 			            "State": "Suggested",
@@ -46723,7 +46655,7 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "table_medidas.indústria_moderado": {
+			    "entity__medida.indústria_moderado": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "_Medidas",
@@ -46732,6 +46664,11 @@ cultureInfo pt-BR
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "indústria moderado": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Ind. Moderado": {
 			            "State": "Suggested",
@@ -46744,7 +46681,7 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "table_medidas.indústria_agressivo": {
+			    "entity__medida.indústria_agressivo": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "_Medidas",
@@ -46753,6 +46690,11 @@ cultureInfo pt-BR
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "indústria agressivo": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Ind. Agressivo": {
 			            "State": "Suggested",
@@ -46765,7 +46707,7 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "table_medidas.indústria_cenário": {
+			    "entity__medida.indústria_cenário1": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "_Medidas",
@@ -46775,7 +46717,419 @@ cultureInfo pt-BR
 			      "State": "Generated",
 			      "Terms": [
 			        {
+			          "indústria cenário": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
 			          "Indústria do cenário": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "d_cenario_MS.intensidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCenarioMS",
+			          "ConceptualProperty": "Intensidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "intensidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_cenario_MS.piso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCenarioMS",
+			          "ConceptualProperty": "Piso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "piso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_cenario_MS.amplitude_base": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCenarioMS",
+			          "ConceptualProperty": "Amplitude Base"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "amplitude base": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "base": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "amplitude headquarters": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "amplitude center": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "amplitude seat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "amplitude station": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "headquarters": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "center": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "seat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "station": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "amplitude pier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "d folga cenario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dFolgaCenario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.chave_sr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "chave_sr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "chave sr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "chave_sr": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.produto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "produto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "produto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.industria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "industria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "industria": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.demanda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "demanda"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "demanda": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.vida_util": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "vida_util"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vida util": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "vida_util": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.renovacao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "renovacao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "renovacao": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.folga": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "folga"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "folga": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.pct_conservador": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "pct_conservador"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pct conservador": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pct_conservador": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.pct_agressivo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "pct_agressivo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pct agressivo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pct_agressivo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.parque": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "parque"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "parque": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.cobertura": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "cobertura"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cobertura": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_folga_cenario.amplitude": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dFolgaCenario",
+			          "ConceptualProperty": "amplitude"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "amplitude": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "segclientes_vw_clientes_atual.classificacao_crm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "segclientes_vw_clientes_atual",
+			          "ConceptualProperty": "classificacao_crm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Classificação": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -54540,6 +54894,897 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_folga_cenario_has_amplitude": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.amplitude": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.amplitude"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.amplitude"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_amplitudes"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_cobertura": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.cobertura": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.cobertura"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.cobertura"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_coberturas"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_parque": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.parque": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.parque"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.parque"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_parques"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_pct_agressivo": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.pct_agressivo": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.pct_agressivo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.pct_agressivo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_pct_agressivos"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_pct_conservador": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.pct_conservador": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.pct_conservador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.pct_conservador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_pct_conservadors"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_folga": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.folga": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.folga"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.folga"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_folgas"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_renovacao": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.renovacao": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.renovacao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.renovacao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_renovacaos"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_vida_util": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.vida_util": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.vida_util"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.vida_util"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_vida_utils"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_demanda": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.demanda": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.demanda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.demanda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_demandas"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_industria": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.industria": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.industria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.industria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_industrias"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_produto": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.produto": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.produto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.produto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_produtos"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_chave_sr": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "d_folga_cenario.chave_sr": {
+			          "Target": {
+			            "Entity": "d_folga_cenario.chave_sr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "d_folga_cenario.chave_sr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_chave_sr"
+			        }
+			      ]
+			    },
+			    "d_cenario_MS_has_amplitude_base": {
+			      "Binding": {
+			        "ConceptualEntity": "dCenarioMS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_cenario_MS": {
+			          "Target": {
+			            "Entity": "d_cenario_MS"
+			          }
+			        },
+			        "d_cenario_MS.amplitude_base": {
+			          "Target": {
+			            "Entity": "d_cenario_MS.amplitude_base"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_cenario_MS"
+			            },
+			            "Object": {
+			              "Role": "d_cenario_MS.amplitude_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_cenario_MS_have_amplitude_bases"
+			        }
+			      ]
+			    },
+			    "d_cenario_MS_has_piso": {
+			      "Binding": {
+			        "ConceptualEntity": "dCenarioMS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_cenario_MS": {
+			          "Target": {
+			            "Entity": "d_cenario_MS"
+			          }
+			        },
+			        "d_cenario_MS.piso": {
+			          "Target": {
+			            "Entity": "d_cenario_MS.piso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_cenario_MS"
+			            },
+			            "Object": {
+			              "Role": "d_cenario_MS.piso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_cenario_MS_have_pisos"
+			        }
+			      ]
+			    },
+			    "d_cenario_MS_has_intensidade": {
+			      "Binding": {
+			        "ConceptualEntity": "dCenarioMS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_cenario_MS": {
+			          "Target": {
+			            "Entity": "d_cenario_MS"
+			          }
+			        },
+			        "d_cenario_MS.intensidade": {
+			          "Target": {
+			            "Entity": "d_cenario_MS.intensidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_cenario_MS"
+			            },
+			            "Object": {
+			              "Role": "d_cenario_MS.intensidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_cenario_MS_have_intensidades"
+			        }
+			      ]
+			    },
+			    "siscobertura_projecao_produto_has_entity__medida_indústria_cenário1": {
+			      "Binding": {
+			        "ConceptualEntity": "siscobertura_projecao_produto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "siscobertura_projecao_produto": {
+			          "Target": {
+			            "Entity": "siscobertura_projecao_produto"
+			          }
+			        },
+			        "entity__medida.indústria_cenário1": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_cenário1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "siscobertura_projecao_produto"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_cenário1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "siscobertura_projecao_produtos_have_indústria_cenário"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_indústria_cenário1": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.indústria_cenário1": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_cenário1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_cenário1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_indústria_cenário"
+			        }
+			      ]
+			    },
+			    "d_cenario_MS_has_entity__medida_indústria_cenário1": {
+			      "Binding": {
+			        "ConceptualEntity": "dCenarioMS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_cenario_MS": {
+			          "Target": {
+			            "Entity": "d_cenario_MS"
+			          }
+			        },
+			        "entity__medida.indústria_cenário1": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_cenário1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_cenario_MS"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_cenário1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_cenario_MS_have_indústria_cenário"
+			        }
+			      ]
+			    },
+			    "siscobertura_projecao_produto_has_entity__medida_indústria_agressivo": {
+			      "Binding": {
+			        "ConceptualEntity": "siscobertura_projecao_produto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "siscobertura_projecao_produto": {
+			          "Target": {
+			            "Entity": "siscobertura_projecao_produto"
+			          }
+			        },
+			        "entity__medida.indústria_agressivo": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_agressivo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "siscobertura_projecao_produto"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_agressivo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "siscobertura_projecao_produtos_have_indústria_agressivo"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_indústria_agressivo": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.indústria_agressivo": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_agressivo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_agressivo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_indústria_agressivo"
+			        }
+			      ]
+			    },
+			    "d_cenario_MS_has_entity__medida_indústria_agressivo": {
+			      "Binding": {
+			        "ConceptualEntity": "dCenarioMS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_cenario_MS": {
+			          "Target": {
+			            "Entity": "d_cenario_MS"
+			          }
+			        },
+			        "entity__medida.indústria_agressivo": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_agressivo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_cenario_MS"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_agressivo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_cenario_MS_have_indústria_agressivo"
+			        }
+			      ]
+			    },
+			    "siscobertura_projecao_produto_has_entity__medida_indústria_moderado": {
+			      "Binding": {
+			        "ConceptualEntity": "siscobertura_projecao_produto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "siscobertura_projecao_produto": {
+			          "Target": {
+			            "Entity": "siscobertura_projecao_produto"
+			          }
+			        },
+			        "entity__medida.indústria_moderado": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_moderado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "siscobertura_projecao_produto"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_moderado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "siscobertura_projecao_produtos_have_indústria_moderado"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_indústria_moderado": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.indústria_moderado": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_moderado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_moderado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_indústria_moderado"
+			        }
+			      ]
+			    },
+			    "d_cenario_MS_has_entity__medida_indústria_moderado": {
+			      "Binding": {
+			        "ConceptualEntity": "dCenarioMS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_cenario_MS": {
+			          "Target": {
+			            "Entity": "d_cenario_MS"
+			          }
+			        },
+			        "entity__medida.indústria_moderado": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_moderado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_cenario_MS"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_moderado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_cenario_MS_have_indústria_moderado"
+			        }
+			      ]
+			    },
+			    "siscobertura_projecao_produto_has_entity__medida_indústria_conservador": {
+			      "Binding": {
+			        "ConceptualEntity": "siscobertura_projecao_produto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "siscobertura_projecao_produto": {
+			          "Target": {
+			            "Entity": "siscobertura_projecao_produto"
+			          }
+			        },
+			        "entity__medida.indústria_conservador": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_conservador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "siscobertura_projecao_produto"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_conservador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "siscobertura_projecao_produtos_have_indústria_conservador"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_indústria_conservador": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.indústria_conservador": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_conservador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_conservador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_indústria_conservador"
+			        }
+			      ]
+			    },
+			    "d_cenario_MS_has_entity__medida_indústria_conservador": {
+			      "Binding": {
+			        "ConceptualEntity": "dCenarioMS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_cenario_MS": {
+			          "Target": {
+			            "Entity": "d_cenario_MS"
+			          }
+			        },
+			        "entity__medida.indústria_conservador": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_conservador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_cenario_MS"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_conservador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_cenario_MS_have_indústria_conservador"
+			        }
+			      ]
+			    },
 			    "d_sazonalidade_has_peso": {
 			      "Binding": {
 			        "ConceptualEntity": "dSazonalidade"
@@ -60384,20 +61629,20 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
-			    "d_cenario_MS_has_piso_meta_oficial": {
+			    "siscobertura_projecao_produto_has_entity__medida_indústria_cenário": {
 			      "Binding": {
-			        "ConceptualEntity": "dCenarioMS"
+			        "ConceptualEntity": "siscobertura_projecao_produto"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "d_cenario_MS": {
+			        "siscobertura_projecao_produto": {
 			          "Target": {
-			            "Entity": "d_cenario_MS"
+			            "Entity": "siscobertura_projecao_produto"
 			          }
 			        },
-			        "d_cenario_MS.piso_meta_oficial": {
+			        "entity__medida.indústria_cenário": {
 			          "Target": {
-			            "Entity": "d_cenario_MS.piso_meta_oficial"
+			            "Entity": "entity__medida.indústria_cenário"
 			          }
 			        }
 			      },
@@ -60405,19 +61650,52 @@ cultureInfo pt-BR
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "d_cenario_MS"
+			              "Role": "siscobertura_projecao_produto"
 			            },
 			            "Object": {
-			              "Role": "d_cenario_MS.piso_meta_oficial"
+			              "Role": "entity__medida.indústria_cenário"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "d_cenario_MS_have_piso_meta_oficials"
+			          "ID": "siscobertura_projecao_produtos_have__indústria_cenário"
 			        }
 			      ]
 			    },
-			    "d_cenario_MS_has_fator_gap": {
+			    "d_folga_cenario_has_entity__medida_indústria_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.indústria_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.indústria_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.indústria_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have__indústria_cenário"
+			        }
+			      ]
+			    },
+			    "d_cenario_MS_has_entity__medida_indústria_cenário": {
 			      "Binding": {
 			        "ConceptualEntity": "dCenarioMS"
 			      },
@@ -60428,9 +61706,9 @@ cultureInfo pt-BR
 			            "Entity": "d_cenario_MS"
 			          }
 			        },
-			        "d_cenario_MS.fator_gap": {
+			        "entity__medida.indústria_cenário": {
 			          "Target": {
-			            "Entity": "d_cenario_MS.fator_gap"
+			            "Entity": "entity__medida.indústria_cenário"
 			          }
 			        }
 			      },
@@ -60441,12 +61719,111 @@ cultureInfo pt-BR
 			              "Role": "d_cenario_MS"
 			            },
 			            "Object": {
-			              "Role": "d_cenario_MS.fator_gap"
+			              "Role": "entity__medida.indústria_cenário"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "d_cenario_MS_have_fator_gaps"
+			          "ID": "d_cenario_MS_have__indústria_cenário"
+			        }
+			      ]
+			    },
+			    "siscobertura_projecao_produto_has_entity__medida_rótulo_cen_indústria_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "siscobertura_projecao_produto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "siscobertura_projecao_produto": {
+			          "Target": {
+			            "Entity": "siscobertura_projecao_produto"
+			          }
+			        },
+			        "entity__medida.rótulo_cen_indústria_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.rótulo_cen_indústria_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "siscobertura_projecao_produto"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.rótulo_cen_indústria_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "siscobertura_projecao_produtos_have_rótulo_cen_indústria_cenário"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_rótulo_cen_indústria_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.rótulo_cen_indústria_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.rótulo_cen_indústria_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.rótulo_cen_indústria_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_rótulo_cen_indústria_cenário"
+			        }
+			      ]
+			    },
+			    "d_cenario_MS_has_entity__medida_rótulo_cen_indústria_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "dCenarioMS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_cenario_MS": {
+			          "Target": {
+			            "Entity": "d_cenario_MS"
+			          }
+			        },
+			        "entity__medida.rótulo_cen_indústria_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.rótulo_cen_indústria_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_cenario_MS"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.rótulo_cen_indústria_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_cenario_MS_have_rótulo_cen_indústria_cenário"
 			        }
 			      ]
 			    },
@@ -61638,6 +63015,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "segclientes_vw_clientes_atual_has_entity__medida_C360_tem_seleção": {
+			      "Binding": {
+			        "ConceptualEntity": "segclientes_vw_clientes_atual"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "segclientes_vw_clientes_atual": {
+			          "Target": {
+			            "Entity": "segclientes_vw_clientes_atual"
+			          }
+			        },
+			        "entity__medida.C360_tem_seleção": {
+			          "Target": {
+			            "Entity": "entity__medida.C360_tem_seleção"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "segclientes_vw_clientes_atual"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.C360_tem_seleção"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "segclientes_vw_clientes_atuals_have_C360_tem_seleção"
+			        }
+			      ]
+			    },
 			    "d_cenario_MS_has_entity__medida_título_cenário": {
 			      "Binding": {
 			        "ConceptualEntity": "dCenarioMS"
@@ -61704,6 +63114,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_folga_cenario_has_entity__medida_rótulo_cen_adicionais": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.rótulo_cen_adicionais": {
+			          "Target": {
+			            "Entity": "entity__medida.rótulo_cen_adicionais"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.rótulo_cen_adicionais"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_rótulo_cen_adicionais"
+			        }
+			      ]
+			    },
 			    "d_cenario_MS_has_entity__medida_rótulo_cen_adicionais": {
 			      "Binding": {
 			        "ConceptualEntity": "dCenarioMS"
@@ -61767,6 +63210,39 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "siscobertura_projecao_produtos_have_rótulo_cen_meta_cenário"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_rótulo_cen_meta_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.rótulo_cen_meta_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.rótulo_cen_meta_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.rótulo_cen_meta_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_rótulo_cen_meta_cenário"
 			        }
 			      ]
 			    },
@@ -61935,6 +63411,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_folga_cenario_has_entity__medida_atingimento_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.atingimento_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.atingimento_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.atingimento_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have__atingimento_cenário"
+			        }
+			      ]
+			    },
 			    "d_cenario_MS_has_entity__medida_atingimento_cenário": {
 			      "Binding": {
 			        "ConceptualEntity": "dCenarioMS"
@@ -61998,6 +63507,39 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "siscobertura_projecao_produtos_have_vendas_cenário"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_vendas_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.vendas_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.vendas_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.vendas_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_vendas_cenário"
 			        }
 			      ]
 			    },
@@ -67149,6 +68691,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_folga_cenario_has_entity__medida_meta_MS_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.meta_MS_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.meta_MS_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.meta_MS_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_meta_MS_cenário"
+			        }
+			      ]
+			    },
 			    "d_cenario_MS_has_entity__medida_meta_MS_cenário": {
 			      "Binding": {
 			        "ConceptualEntity": "dCenarioMS"
@@ -67212,6 +68787,39 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "siscobertura_projecao_produtos_have_negócios_cenário"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_negócios_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.negócios_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.negócios_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.negócios_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_negócios_cenário"
 			        }
 			      ]
 			    },
@@ -67281,6 +68889,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_folga_cenario_has_entity__medida_vendas_adicionais_cenário": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.vendas_adicionais_cenário": {
+			          "Target": {
+			            "Entity": "entity__medida.vendas_adicionais_cenário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.vendas_adicionais_cenário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_vendas_adicionais_cenário"
+			        }
+			      ]
+			    },
 			    "d_cenario_MS_has_entity__medida_vendas_adicionais_cenário": {
 			      "Binding": {
 			        "ConceptualEntity": "dCenarioMS"
@@ -67344,6 +68985,39 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "siscobertura_projecao_produtos_have_vendas_agressivo"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_vendas_agressivo": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.vendas_agressivo": {
+			          "Target": {
+			            "Entity": "entity__medida.vendas_agressivo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.vendas_agressivo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_vendas_agressivo"
 			        }
 			      ]
 			    },
@@ -67413,6 +69087,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_folga_cenario_has_entity__medida_vendas_moderado": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.vendas_moderado": {
+			          "Target": {
+			            "Entity": "entity__medida.vendas_moderado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.vendas_moderado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_vendas_moderado"
+			        }
+			      ]
+			    },
 			    "d_cenario_MS_has_entity__medida_vendas_moderado": {
 			      "Binding": {
 			        "ConceptualEntity": "dCenarioMS"
@@ -67476,6 +69183,39 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "siscobertura_projecao_produtos_have_vendas_conservador"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_vendas_conservador": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.vendas_conservador": {
+			          "Target": {
+			            "Entity": "entity__medida.vendas_conservador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.vendas_conservador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_vendas_conservador"
 			        }
 			      ]
 			    },
@@ -67545,6 +69285,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_folga_cenario_has_entity__medida_MS_agressivo": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.MS_agressivo": {
+			          "Target": {
+			            "Entity": "entity__medida.MS_agressivo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.MS_agressivo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_MS_agressivo"
+			        }
+			      ]
+			    },
 			    "d_cenario_MS_has_entity__medida_MS_agressivo": {
 			      "Binding": {
 			        "ConceptualEntity": "dCenarioMS"
@@ -67611,6 +69384,39 @@ cultureInfo pt-BR
 			        }
 			      ]
 			    },
+			    "d_folga_cenario_has_entity__medida_MS_moderado": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.MS_moderado": {
+			          "Target": {
+			            "Entity": "entity__medida.MS_moderado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.MS_moderado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_MS_moderado"
+			        }
+			      ]
+			    },
 			    "d_cenario_MS_has_entity__medida_MS_moderado": {
 			      "Binding": {
 			        "ConceptualEntity": "dCenarioMS"
@@ -67674,6 +69480,39 @@ cultureInfo pt-BR
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "siscobertura_projecao_produtos_have_MS_conservador"
+			        }
+			      ]
+			    },
+			    "d_folga_cenario_has_entity__medida_MS_conservador": {
+			      "Binding": {
+			        "ConceptualEntity": "dFolgaCenario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_folga_cenario": {
+			          "Target": {
+			            "Entity": "d_folga_cenario"
+			          }
+			        },
+			        "entity__medida.MS_conservador": {
+			          "Target": {
+			            "Entity": "entity__medida.MS_conservador"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_folga_cenario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.MS_conservador"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_folga_cenarios_have_MS_conservador"
 			        }
 			      ]
 			    },

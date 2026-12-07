@@ -1,0 +1,39 @@
+/// Cliente / Não Cliente pela regra do CRM CE (Clusterização): Cliente = ao menos 1 chassi C&F (clusterizacao_resultados) ou Agrícola A&T (Exc_Revisao) com idade do modelo <= idade_maxima_anos.
+table segclientes_classificacao_crm
+	isHidden
+	lineageTag: b39326a0-514c-4b70-b548-cae59630569b
+
+	column cliente_id
+		dataType: int64
+		formatString: 0
+		lineageTag: ebb53b73-da80-4ec3-84f4-dd94bdae797f
+		summarizeBy: none
+		sourceColumn: cliente_id
+
+	column chassis_ce
+		dataType: int64
+		formatString: 0
+		lineageTag: ab5ab7be-caa5-437b-829d-6c534c6a5057
+		summarizeBy: none
+		sourceColumn: chassis_ce
+
+	column chassis_ag
+		dataType: int64
+		formatString: 0
+		lineageTag: e575898e-cc08-42a0-8db4-93b3e1d287cb
+		summarizeBy: none
+		sourceColumn: chassis_ag
+
+	column classificacao_crm
+		dataType: string
+		lineageTag: 3038a292-d47b-4996-8f51-6b1d3b095e55
+		sourceColumn: classificacao_crm
+
+	partition segclientes_classificacao_crm = m
+		mode: import
+		source =
+				let
+				  Fonte = Sql.Database("10.14.152.11", "DB_MKT", [Query = "WITH par AS (SELECT TOP 1 idade_maxima_anos FROM DB_MKT_CRM_JD_CE.dbo.clusterizacao_parametros ORDER BY id), exc AS (SELECT codigo FROM DB_MKT_CRM_JD_CE.dbo.clusterizacao_regras_modelo WHERE ativo = 1 AND tipo_match = 'EXATO' AND categoria_especial = 'EXCLUIDO'), r AS (SELECT REPLACE(REPLACE(REPLACE(REPLACE(LTRIM(RTRIM(CGCCPF)), '.', ''), '-', ''), '/', ''), ' ', '') AS documento, UPPER(LTRIM(RTRIM(Chassi))) AS chassi, UPPER(REPLACE(REPLACE(REPLACE(REPLACE(LTRIM(RTRIM(ISNULL(Modelo, ''))), ' ', ''), '-', ''), CHAR(9), ''), CHAR(160), '')) AS modelo_norm, TRY_CAST(LEFT(LTRIM(RTRIM(CAST(AnoModelo AS varchar(20)))), 4) AS int) AS ano, UPPER(LTRIM(RTRIM(ISNULL(Marca, '')))) AS marca, CASE WHEN UPPER(LTRIM(RTRIM(ISNULL(DescricaoGrupoModelo, '')))) = 'CH500' THEN 'CH' ELSE UPPER(LTRIM(RTRIM(ISNULL(Tipo_Modelo, '')))) END AS tipo, UPPER(LTRIM(RTRIM(ISNULL(DescricaoGrupoModelo, '')))) AS grupo, UPPER(LTRIM(RTRIM(ISNULL(agricola_ou_construcao, '')))) AS linha FROM OPERATION_CENTER.dbo.Exc_Revisao WHERE CGCCPF IS NOT NULL AND CGCCPF <> '' AND Chassi IS NOT NULL AND Chassi <> ''), ag AS (SELECT r.documento, COUNT(DISTINCT r.chassi) AS chassis_ag FROM r CROSS JOIN par WHERE r.marca IN ('CIB','HAM','VOG','WG','WIR','JD') AND r.tipo IN ('TR','CA','PL','PV','FH','CP','CH') AND (r.linha = 'A&T' OR r.grupo = 'CH500') AND r.ano BETWEEN 1900 AND 2100 AND YEAR(GETDATE()) - r.ano <= par.idade_maxima_anos AND r.modelo_norm NOT IN (SELECT codigo FROM exc) GROUP BY r.documento), ce AS (SELECT documento, chassis AS chassis_ce FROM DB_MKT_CRM_JD_CE.dbo.clusterizacao_resultados) SELECT c.cliente_id, ISNULL(ce.chassis_ce, 0) AS chassis_ce, ISNULL(ag.chassis_ag, 0) AS chassis_ag, CASE WHEN ce.documento IS NOT NULL OR ag.documento IS NOT NULL THEN 'Cliente' ELSE N'Não Cliente' END AS classificacao_crm FROM DB_MKT.dbo.segclientes_vw_clientes_atual c LEFT JOIN ce ON ce.documento = c.documento LEFT JOIN ag ON ag.documento = c.documento"])
+				in
+				  Fonte
+

@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "_Medidas.Demanda",
-              "nativeQueryRef": "Demanda da ADR",
-              "displayName": "Demanda da ADR"
+              "nativeQueryRef": "Potencial da ADR",
+              "displayName": "Potencial da ADR"
             }
           ]
         }

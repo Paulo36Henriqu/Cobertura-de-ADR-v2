@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "_Medidas.Demanda Clientes",
-              "nativeQueryRef": "Demanda dos clientes",
-              "displayName": "Demanda dos clientes"
+              "nativeQueryRef": "Potencial dos clientes",
+              "displayName": "Potencial dos clientes"
             }
           ]
         }

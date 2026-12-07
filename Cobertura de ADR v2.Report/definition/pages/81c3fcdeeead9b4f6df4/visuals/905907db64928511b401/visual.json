@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "_Medidas.% Cobertura",
-              "nativeQueryRef": "% Cobertura da Demanda",
-              "displayName": "% Cobertura da Demanda"
+              "nativeQueryRef": "% Cobertura do Potencial",
+              "displayName": "% Cobertura do Potencial"
             }
           ]
         }
