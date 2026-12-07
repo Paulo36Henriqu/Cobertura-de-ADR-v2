@@ -251,13 +251,46 @@ table siscobertura_projecao_industria
 
 	partition siscobertura_projecao_industria = m
 		mode: import
-		source =
+		source = ```
 				let
 				  Fonte = Sql.Databases("10.14.152.11"),
-				  #"Navegação 1" = Fonte{[Name = "DB_MKT"]}[Data],
-				  #"Navegação 2" = #"Navegação 1"{[Schema = "dbo", Item = "siscobertura_projecao_industria"]}[Data]
+				  Nav1 = Fonte{[Name = "DB_MKT"]}[Data],
+				  Base = Nav1{[Schema = "dbo", Item = "siscobertura_projecao_industria"]}[Data],
+				  ColsInt = {"demanda", "parque_valido"},
+				  ColsDbl = {"participacao_estado", "industria_cidade", "crm_ganhas_fy", "crm_perdidas_fy", "crm_abertas"},
+				  Ref = (g as text, campo as text, padrao) => let l = Table.SelectRows(Base, each [filial] = "PONTES E LACERDA" and [sub_regiao] = "SR1" and [grupo] = g and [id_ibge] <> IdOrig) in if Table.IsEmpty(l) then padrao else Record.Field(l{0}, campo),
+				  Ajustar = (r as record) as record =>
+				    let
+				      dav = r[cen_agricola] = "Davyd",
+				      ms = if dav then Ref(r[grupo], "meta_ms", r[meta_ms]) else r[meta_ms],
+				      tx = if dav then Ref(r[grupo], "taxa_conversao", r[taxa_conversao]) else r[taxa_conversao],
+				      vm = if r[industria_cidade] = null or ms = null then null else r[industria_cidade] * ms,
+				      neg = if vm = null or tx = null or tx = 0 then null else vm / tx
+				    in
+				      Record.TransformFields(r, {
+				        {"meta_ms", (v) => ms}, {"taxa_conversao", (v) => tx},
+				        {"vendas_meta", (v) => vm}, {"negocios_necessarios", (v) => neg},
+				        {"pct_meta_vendas", (v) => if vm <> null and vm > 0 and r[crm_ganhas_fy] <> null then r[crm_ganhas_fy] / vm else v}
+				      }),
+				// Comodoro (5103304) dividida meio a meio: Jardel (VHA SR2, id original) e Davyd (PEL SR1, id 9005103304)
+				  IdOrig = 5103304,
+				  IdDavyd = 9005103304,
+				  Metade = (v, jardel as logical) => if v = null then null else if jardel then Number.RoundUp(v / 2) else v - Number.RoundUp(v / 2),
+				  Meio = (v) => if v = null then null else v / 2,
+				  Dividir = (r as record, jardel as logical) as record =>
+				    let
+				      r1 = Record.TransformFields(r, List.Transform(List.Intersect({ColsInt, Record.FieldNames(r)}), (c) => {c, (v) => Metade(v, jardel)}) & List.Transform(List.Intersect({ColsDbl, Record.FieldNames(r)}), (c) => {c, Meio})),
+				      r2 = if jardel then r1 else Record.TransformFields(r1, {{"id_ibge", (v) => IdDavyd}, {"filial", (v) => "PONTES E LACERDA"}, {"filial_sigla", (v) => "PEL"}, {"sub_regiao", (v) => "SR1"}, {"cen_agricola", (v) => "Davyd"}}, MissingField.Ignore)
+				    in
+				      Ajustar(r2),
+				  Orig = Table.SelectRows(Base, each [id_ibge] = IdOrig),
+				  Resto = Table.SelectRows(Base, each [id_ibge] <> IdOrig),
+				  Novas = List.Combine(List.Transform(Table.ToRecords(Orig), (r) => {Dividir(r, true), Dividir(r, false)})),
+				  Resultado = Table.Combine({Resto, Table.FromRecords(Novas, Value.Type(Base))})
 				in
-				  #"Navegação 2"
+				  Resultado
+				
+				```
 
 	annotation PBI_ResultType = Table
 

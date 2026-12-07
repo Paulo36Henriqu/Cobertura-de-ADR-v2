@@ -362,13 +362,34 @@ table siscobertura_cidade
 
 	partition siscobertura_cidade = m
 		mode: import
-		source =
+		source = ```
 				let
 				  Fonte = Sql.Databases("10.14.152.11"),
-				  #"Navegação 1" = Fonte{[Name = "DB_MKT"]}[Data],
-				  #"Navegação 2" = #"Navegação 1"{[Schema = "dbo", Item = "siscobertura_cidade"]}[Data]
+				  Nav1 = Fonte{[Name = "DB_MKT"]}[Data],
+				  Base = Nav1{[Schema = "dbo", Item = "siscobertura_cidade"]}[Data],
+				  Prods = {"TRG", "TR6", "CA", "PV", "TR5", "TRCE", "PL"},
+				  ColsInt = List.Transform(Prods, each "demanda_" & _) & List.Transform(Prods, each "total_" & _) & {"demanda_tratores_base"},
+				  ColsDbl = {"area_graos_ha", "area_pastagem_ha", "area_culturas_especiais_ha", "area_temporarias_ha"},
+				  Ajustar = (r as record) as record => Record.TransformFields(r, List.Transform(Prods, (p) => {"pct_cobertura_" & p, (v) => let d = Record.Field(r, "demanda_" & p), t = Record.Field(r, "total_" & p) in if d <> null and d > 0 and t <> null then t / d else v}), MissingField.Ignore),
+				// Comodoro (5103304) dividida meio a meio: Jardel (VHA SR2, id original) e Davyd (PEL SR1, id 9005103304)
+				  IdOrig = 5103304,
+				  IdDavyd = 9005103304,
+				  Metade = (v, jardel as logical) => if v = null then null else if jardel then Number.RoundUp(v / 2) else v - Number.RoundUp(v / 2),
+				  Meio = (v) => if v = null then null else v / 2,
+				  Dividir = (r as record, jardel as logical) as record =>
+				    let
+				      r1 = Record.TransformFields(r, List.Transform(List.Intersect({ColsInt, Record.FieldNames(r)}), (c) => {c, (v) => Metade(v, jardel)}) & List.Transform(List.Intersect({ColsDbl, Record.FieldNames(r)}), (c) => {c, Meio})),
+				      r2 = if jardel then r1 else Record.TransformFields(r1, {{"id_ibge", (v) => IdDavyd}, {"filial", (v) => "PONTES E LACERDA"}, {"filial_sigla", (v) => "PEL"}, {"sub_regiao", (v) => "SR1"}, {"cen_agricola", (v) => "Davyd"}}, MissingField.Ignore)
+				    in
+				      Ajustar(r2),
+				  Orig = Table.SelectRows(Base, each [id_ibge] = IdOrig),
+				  Resto = Table.SelectRows(Base, each [id_ibge] <> IdOrig),
+				  Novas = List.Combine(List.Transform(Table.ToRecords(Orig), (r) => {Dividir(r, true), Dividir(r, false)})),
+				  Resultado = Table.Combine({Resto, Table.FromRecords(Novas, Value.Type(Base))})
 				in
-				  #"Navegação 2"
+				  Resultado
+				
+				```
 
 	annotation PBI_ResultType = Table
 
